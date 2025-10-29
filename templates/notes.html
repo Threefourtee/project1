@@ -1,0 +1,20 @@
+{% extends 'index.html' %}
+
+{% block head %}  
+<link rel="stylesheet" type="text/css" href=".\static\css\index.css" />
+<h1>Дневник программиста<h1/>
+    <form method="POST" action="/submit" >
+            <h>Добавьте запись в дневник</h><br>
+            <label for="records">Данные:</label>
+            <input type="text" id="records" name="records" required>
+        <button type="submit">Добавить запись</button>
+    </form>
+    <a href="/display_data" target="_blank">
+    <button>просмотр последней записи</button><br>
+    </a>
+    <br>
+    <a href="/">Вернуться</a>
+    <br>
+{% endblock %}
+{% block body %}
+{% endblock %}

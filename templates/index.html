@@ -1,15 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
+    {% block head %}
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href=".\static\css\index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href=".\static\css\index.css" />
+    {% endblock %}
 </head>
 <body>
-    <h1>Exapmle for begginers</h1>
-    <p>Готовимся к сдаче курса невероятными темпами</p>
-    <img src="{{ url_for('static', filename='img/photo.png')}}", style="width: 900px; height: 600px;" />
+    {% block body %}
+    <img src="..\static\img\Flask_logo.png" width="400" height="200" />
+    <h1>Достижения и навыки</h1>
+    <a href="/diary_programist" target="_blank">
+        <button>Дневник программиста</button>
+    </a>
+    <br>
+    <br>
+
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th></th>
+                <th><a href="https://lms.synergy.ru/student/updiscipline/7149428/1826336/1/1">Тема 1. Основы Flask</a></th>
+                <th>Тема 2. HTML & CSS</th>
+                <th>Тема 3. Шаблоны и формы в Flask</th>
+                <th>Тема 4.Основы Flask-SQLAlchemy</th>
+                <th>Тема 5. Авторизация в Flask</th>
+                <th>Тема 6. Работа с REST API</th>
+                <th>Тема 7. Итоговый проект</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>% выполнения темы</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>% выполнения домашних заданий</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>% понимания информации</td>
+                <td>100</td>
+                <td>100</td>
+                <td>85</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><i>Комментарий</i></td>
+                <td>Отличная тема, вводные рассказаны четко, было несколько технических проблем, но решились быстро</td>
+                <td>Хорошее объяснение материала, <span style="color:red">проработать внимательность к деталям со своей стороны</span></td>
+                <td>Трудности с наследованием шаблонов продлились несколько часов</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+    {% endblock %}
 </body>
 </html>

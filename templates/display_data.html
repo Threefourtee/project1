@@ -1,0 +1,19 @@
+{% extends 'index.html' %}
+
+{% block head %}
+<link rel="stylesheet" type="text/css" href=".\static\css\index.css" />
+<!doctype html>
+<html>
+<head>
+    <title>Сохраненные данные</title>
+</head>
+<body>
+    <h1>Ваши сохраненные данные в дневнике программиста</h1>
+    <p>Данные: {{ diary.records }}</p>
+    <a href="/">Вернуться</a><br>
+</body>
+</html>
+{% endblock %}
+
+{% block body %}
+{% endblock %}
